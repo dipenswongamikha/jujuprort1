@@ -1,0 +1,409 @@
+!DOCTYPE html
+html lang=en
+head
+  meta charset=UTF-8 
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  meta name=description content=JUJU Intelligence - AI-Powered Market Intelligence for Elite Investors
+  titleJUJU  Premium Market Intelligencetitle
+  style
+     {
+      margin 0;
+      padding 0;
+      box-sizing border-box;
+      font-family 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background #0f0f13;
+      color #e6e6ff;
+      line-height 1.6;
+      overflow-x hidden;
+    }
+    header {
+      padding 1.5rem 5%;
+      display flex;
+      justify-content space-between;
+      align-items center;
+      border-bottom 1px solid #2a2a3c;
+      position sticky;
+      top 0;
+      background rgba(15, 15, 19, 0.95);
+      backdrop-filter blur(10px);
+      z-index 100;
+    }
+    .logo {
+      font-size 1.8rem;
+      font-weight 800;
+      background linear-gradient(90deg, #8a2be2, #00c6ff);
+      -webkit-background-clip text;
+      -webkit-text-fill-color transparent;
+    }
+    .nav-links {
+      display flex;
+      gap 2rem;
+    }
+    .nav-links a {
+      color #b0b0d0;
+      text-decoration none;
+      transition color 0.3s;
+      font-weight 500;
+    }
+    .nav-links ahover {
+      color #00c6ff;
+    }
+    .mobile-menu-btn {
+      display none;
+      background none;
+      border none;
+      color #e6e6ff;
+      font-size 1.5rem;
+      cursor pointer;
+    }
+    .hero {
+      text-align center;
+      padding 8rem 5% 6rem;
+      background radial-gradient(ellipse at center, #1a1a25 0%, #0f0f13 70%);
+    }
+    .hero h1 {
+      font-size 3rem;
+      margin-bottom 1.5rem;
+      background linear-gradient(90deg, #ffffff, #a0a0ff);
+      -webkit-background-clip text;
+      -webkit-text-fill-color transparent;
+      line-height 1.2;
+    }
+    .hero p {
+      font-size 1.3rem;
+      max-width 700px;
+      margin 0 auto 3rem;
+      color #b0b0d0;
+    }
+    .btn {
+      display inline-block;
+      background linear-gradient(90deg, #8a2be2, #00c6ff);
+      color white;
+      padding 1rem 2.5rem;
+      border-radius 30px;
+      text-decoration none;
+      font-weight 600;
+      margin-top 1rem;
+      border none;
+      cursor pointer;
+      transition transform 0.3s, box-shadow 0.3s;
+      font-size 1.1rem;
+    }
+    .btnhover {
+      transform translateY(-3px);
+      box-shadow 0 10px 25px rgba(138, 43, 226, 0.4);
+    }
+    section {
+      padding 5rem 5%;
+    }
+    h2 {
+      font-size 2.5rem;
+      margin-bottom 3rem;
+      text-align center;
+      background linear-gradient(90deg, #ffffff, #a0a0ff);
+      -webkit-background-clip text;
+      -webkit-text-fill-color transparent;
+    }
+    .reports {
+      display grid;
+      grid-template-columns repeat(auto-fit, minmax(320px, 1fr));
+      gap 2.5rem;
+      max-width 1200px;
+      margin 0 auto;
+    }
+    .report-card {
+      background #1a1a25;
+      border-radius 15px;
+      padding 2rem;
+      border 1px solid #2d2d44;
+      transition transform 0.3s, box-shadow 0.3s;
+      position relative;
+      overflow hidden;
+    }
+    .report-cardbefore {
+      content '';
+      position absolute;
+      top 0;
+      left 0;
+      right 0;
+      height 4px;
+      background linear-gradient(90deg, #8a2be2, #00c6ff);
+    }
+    .report-cardhover {
+      transform translateY(-10px);
+      box-shadow 0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+    .report-card h3 {
+      margin-bottom 1rem;
+      color #00c6ff;
+      font-size 1.4rem;
+    }
+    .report-card p {
+      color #b0b0d0;
+      margin-bottom 1.5rem;
+      line-height 1.6;
+    }
+    .pricing {
+      background #151520;
+      text-align center;
+      padding 5rem 5%;
+    }
+    .price {
+      font-size 3rem;
+      font-weight 700;
+      background linear-gradient(90deg, #8a2be2, #00c6ff);
+      -webkit-background-clip text;
+      -webkit-text-fill-color transparent;
+      margin 2rem 0;
+    }
+    .contact {
+      text-align center;
+      padding 5rem 5%;
+    }
+    .contact-form {
+      max-width 600px;
+      margin 0 auto;
+    }
+    .form-group {
+      margin-bottom 1.5rem;
+      text-align left;
+    }
+    input, textarea {
+      width 100%;
+      padding 1rem;
+      background #1a1a25;
+      border 1px solid #2d2d44;
+      border-radius 8px;
+      color white;
+      transition border-color 0.3s;
+      font-size 1rem;
+    }
+    inputfocus, textareafocus {
+      outline none;
+      border-color #8a2be2;
+      box-shadow 0 0 0 2px rgba(138, 43, 226, 0.2);
+    }
+    footer {
+      text-align center;
+      padding 3rem;
+      color #666;
+      border-top 1px solid #222;
+      background #0a0a0f;
+    }
+    
+     About section 
+    .about {
+      text-align center;
+      max-width 800px;
+      margin 0 auto;
+    }
+    .about p {
+      font-size 1.2rem;
+      color #b0b0d0;
+      margin-bottom 2rem;
+      line-height 1.8;
+    }
+    .skills {
+      display flex;
+      flex-wrap wrap;
+      justify-content center;
+      gap 1rem;
+      margin-top 2rem;
+    }
+    .skill-tag {
+      background rgba(138, 43, 226, 0.2);
+      padding 0.7rem 1.5rem;
+      border-radius 25px;
+      border 1px solid #8a2be2;
+      color #c097f0;
+      font-weight 500;
+      transition all 0.3s;
+    }
+    .skill-taghover {
+      background rgba(138, 43, 226, 0.3);
+      transform translateY(-2px);
+    }
+    
+     Mobile responsiveness 
+    @media (max-width 768px) {
+      .nav-links {
+        display none;
+        position absolute;
+        top 100%;
+        left 0;
+        right 0;
+        background #1a1a25;
+        flex-direction column;
+        padding 1rem;
+        border-top 1px solid #2a2a3c;
+      }
+      .nav-links.mobile-open {
+        display flex;
+      }
+      .mobile-menu-btn {
+        display block;
+      }
+      .hero h1 {
+        font-size 2.2rem;
+      }
+      .hero p {
+        font-size 1.1rem;
+      }
+      h2 {
+        font-size 2rem;
+      }
+      .reports {
+        grid-template-columns 1fr;
+      }
+    }
+    
+     Animations 
+    @keyframes fadeInUp {
+      from {
+        opacity 0;
+        transform translateY(30px);
+      }
+      to {
+        opacity 1;
+        transform translateY(0);
+      }
+    }
+    .fade-in {
+      animation fadeInUp 0.8s ease-out;
+    }
+  style
+head
+body
+
+  header
+    div class=logoJUJU INTELLIGENCEdiv
+    nav class=nav-links
+      a href=#aboutAbouta
+      a href=#reportsReportsa
+      a href=#pricingPricinga
+      a href=#contactContacta
+    nav
+    button class=mobile-menu-btn☰button
+  header
+
+  section class=hero fade-in
+    h1AI-Powered Market Intelligence for Elite Investorsh1
+    pCustom institutional-grade reports on tech stocks, real estate yields, and political risk — delivered in 72 hours.p
+    a href=#contact class=btnGet Your Custom Reporta
+  section
+
+  section id=about class=fade-in
+    h2About JUJU Intelligenceh2
+    div class=about
+      pJUJU Intelligence combines cutting-edge AI analysis with deep market expertise to deliver actionable insights for institutional investors, hedge funds, and family offices.p
+      div class=skills
+        div class=skill-tagMarket Analysisdiv
+        div class=skill-tagAI Algorithmsdiv
+        div class=skill-tagFinancial Modelingdiv
+        div class=skill-tagData Visualizationdiv
+        div class=skill-tagRisk Assessmentdiv
+        div class=skill-tagQuantitative Researchdiv
+      div
+    div
+  section
+
+  section id=reports class=fade-in
+    h2Sample Reportsh2
+    div class=reports
+      div class=report-card
+        h3Q3 2025 Top Tech Buysh3
+        pBased on latest 13F fund flows CRCL, AMD, NVDA, TSM, ABNB. Comprehensive analysis of valuation metrics and growth catalysts.p
+        a href=# class=btn style=font-size0.9rem; padding0.8rem 1.5rem;View Samplea
+      div
+      div class=report-card
+        h3AI Impact on Rental Yields (2025–2026)h3
+        pTop 5 real estate markets with AI-driven demand surges. Predictive modeling of rental price trajectories.p
+        a href=# class=btn style=font-size0.9rem; padding0.8rem 1.5rem;View Samplea
+      div
+      div class=report-card
+        h32025–2026 Election Business Riskh3
+        pPolicy impacts on tech, energy, and finance sectors. Scenario analysis and hedging strategies.p
+        a href=# class=btn style=font-size0.9rem; padding0.8rem 1.5rem;View Samplea
+      div
+    div
+  section
+
+  section id=pricing class=pricing fade-in
+    h2Premium Research Packagesh2
+    div class=price$2,500 – $5,000div
+    p style=font-size 1.2rem; color #b0b0d0; max-width 600px; margin 0 auto 2rem;Includes data sourcing, AI analysis, visual charts, and 3 revisions.br72-hour delivery. Confidential & white-labeled.p
+    a href=#contact class=btnRequest a Quotea
+  section
+
+  section id=contact class=contact fade-in
+    h2Get Started Todayh2
+    form class=contact-form
+      div class=form-group
+        input type=text placeholder=Your Name required 
+      div
+      div class=form-group
+        input type=email placeholder=Your Email required 
+      div
+      div class=form-group
+        textarea rows=5 placeholder=Tell me your research needs... requiredtextarea
+      div
+      button type=submit class=btnSend Requestbutton
+    form
+  section
+
+  footer
+    p© 2025 JUJU INTELLIGENCE. All insights for institutional use only.p
+  footer
+
+  script
+     Form submission handler
+    document.querySelector('.contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your interest! We will contact you within 24 hours.');
+      this.reset();
+    });
+    
+     Mobile menu toggle
+    document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('mobile-open');
+    });
+    
+     Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^=#]').forEach(anchor = {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior 'smooth',
+            block 'start'
+          });
+           Close mobile menu if open
+          document.querySelector('.nav-links').classList.remove('mobile-open');
+        }
+      });
+    });
+    
+     Add fade-in animation on scroll
+    const observerOptions = {
+      threshold 0.1,
+      rootMargin '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) = {
+      entries.forEach(entry = {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in');
+        }
+      });
+    }, observerOptions);
+    
+     Observe all sections
+    document.querySelectorAll('section').forEach(section = {
+      observer.observe(section);
+    });
+  script
+body
+html
